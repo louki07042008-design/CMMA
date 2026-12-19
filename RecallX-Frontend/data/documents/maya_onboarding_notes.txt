@@ -1,0 +1,8 @@
+Customer ID: RX-1042
+Customer: Maya Chen
+Document type: Onboarding follow-up
+
+Preference: Maya prefers a concise onboarding timeline with named owners and clear milestones.
+Interest: Maya is interested in reusable project templates for her operations team.
+Topic: The team discussed project handoff timing and workspace permissions.
+Summary: Maya gave positive feedback about the workspace and requested more onboarding examples.

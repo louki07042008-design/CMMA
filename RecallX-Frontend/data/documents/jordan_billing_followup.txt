@@ -1,0 +1,8 @@
+Customer ID: RX-2087
+Customer: Jordan Rivera
+Document type: Support follow-up
+
+Interaction: Jordan could not find a receipt after changing the billing email address.
+Preference: Jordan prefers short, practical instructions with a clear next step.
+Topic: Billing email updates and invoice delivery were discussed.
+Summary: Confirm the updated billing contact and follow up after the receipt is resent.

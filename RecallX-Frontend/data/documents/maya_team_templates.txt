@@ -1,0 +1,8 @@
+Customer ID: RX-1042
+Customer: Maya Chen
+Document type: Quarterly check-in
+
+Interaction: Maya reviewed the refreshed workspace during a quarterly check-in.
+Interest: Maya would like additional templates for recurring project handoffs.
+Topic: Onboarding templates and team seat permissions were discussed.
+Summary: Maya was positive about the updated workspace and asked for more templates.

@@ -1,0 +1,8 @@
+Customer ID: RX-2087
+Customer: Jordan Rivera
+Document type: Product guidance
+
+Preference: Jordan prefers a brief, step-by-step guide instead of long documentation.
+Interest: Jordan is learning to use monthly performance reports for the business.
+Topic: Report setup and contact imports were discussed.
+Summary: A concise walkthrough should help Jordan get started with monthly reports.

@@ -1,0 +1,8 @@
+Customer ID: RX-3195
+Customer: Priya Okafor
+Document type: Product feedback
+
+Interest: Priya is interested in accessible, high-contrast charts for distributed support teams.
+Topic: Dashboard chart contrast and inclusive design were discussed.
+Preference: Priya values clear explanations of product changes and their impact.
+Summary: Share the chart contrast suggestion with the product team for review.
